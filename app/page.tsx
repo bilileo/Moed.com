@@ -148,6 +148,19 @@ export default function Home() {
   const menuSnacks: MenuItem[] = [
     {
       id: 11,
+      name: "Sandwich",
+      image: "/n2.jpg", 
+      variants: [
+        {
+          name: "Sandwich de Jamon con Queso",
+          description: "Con un toque de alfalfa que lo hace diferente.",
+          price: "$90 MXN",
+          image: "/n2.jpg"
+        },
+      ]
+    },
+    {
+      id: 12,
       name: "Wrap de Pechuga",
       image: "/wrap.jpg", 
       variants: [
@@ -155,7 +168,13 @@ export default function Home() {
           name: "Relleno Clásico",
           description: "Tortilla integral (espinaca, integral, chipotle), Pechuga, Zanahoria, Lechuga, Tiras de maiz.",
           price: "$100 MXN",
-          image: "/wrap.jpg"
+          image: "/wrap2.jpg"
+        },
+        {
+          name: "Relleno Caesar",
+          description: "Una rica ensalada caesar en un wrap.",
+          price: "$100 MXN",
+          image: "/wrap1.jpg"
         },
       ]
     },
@@ -231,6 +250,27 @@ export default function Home() {
   ];
 
   const menuBebidas: MenuItem[] = [
+    {
+      id: 4,
+      name: "Cherry Energy",
+      description: "Una explosión vibrante que combina el dulzor misterioso de la cereza con un toque cítrico y burbujeante capaz de encender tu día. ¿Te atreves a probarla?",
+      price: "$85 MXN",
+      image: "/n1.jpg",
+    },
+    {
+      id: 5,
+      name: "Blue Bull",
+      description: "Refrescancia eléctrica en su máxima expresión. Con su hipnótico degradado azul, esta bebida guarda un golpe de energía y frescura helada diseñada para recargarte al instante.",
+      price: "$85 MXN",
+      image: "/n3.jpg",
+    },
+    {
+      id: 6,
+      name: "Energy Moed",
+      description: "La fórmula secreta de la casa. Oscura, intensa y misteriosa, está creada para quienes buscan llevar su energía al siguiente nivel con un sabor inigualable.",
+      price: "$85 MXN",
+      image: "/n4.jpg",
+    },
     {
       id: 7,
       name: "Matcha Protein",
