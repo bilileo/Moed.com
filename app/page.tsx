@@ -256,7 +256,7 @@ export default function Home() {
         },
       ],
     },
-    {
+    /**{
       id: 5,
       name: "Pan de Muerto",
       image: "/pan_muerto.jpg",
@@ -276,7 +276,7 @@ export default function Home() {
           image: "/pan_muerto.jpg",
         },
       ],
-    },
+    },**/
   ];
 
   const menuBebidas: MenuItem[] = [
